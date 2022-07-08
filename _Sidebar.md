@@ -1,3 +1,3 @@
 # header
-##Body
-###footter
+## Body
+### Footter
